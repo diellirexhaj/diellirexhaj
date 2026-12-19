@@ -2,6 +2,8 @@
 
 Founder of [ClaimParrot](https://claimparrot.com). I build AI products, websites and 3D experiences from Prizren, Kosovo.
 
+My site and writing: [diellirexhaj.pages.dev](https://diellirexhaj.pages.dev)
+
 ## What I work on
 
 **ClaimParrot** is software for US behavioral-health practices. A practice sends one de-identified insurance denial and gets back an appeal packet: the letter, an evidence checklist and a deadline plan. AI drafts the packet, a person checks it, and the clinic's own clinician reviews and signs. I founded it in 2026 and lead the product.
@@ -12,12 +14,12 @@ Most of my code lives in private repositories, so this profile shows less than I
 
 ## What I write about
 
-Local AI models, agents and evals, AI risks, design and engineering. A few starting points:
+Local AI models, agents and evals, AI risks, design and engineering. [All articles](https://diellirexhaj.pages.dev/writing/), or a few starting points:
 
-- An AI agent without evals is a demo
-- Hallucination is not a bug you can patch
-- Building AI products from a small country
-- Simple websites win
+- [An AI agent without evals is a demo](https://diellirexhaj.pages.dev/writing/agent-without-evals-is-a-demo/)
+- [Hallucination is not a bug you can patch](https://diellirexhaj.pages.dev/writing/hallucination-is-not-a-bug/)
+- [Building AI products from a small country](https://diellirexhaj.pages.dev/writing/building-ai-products-from-a-small-country/)
+- [Simple websites win](https://diellirexhaj.pages.dev/writing/simple-websites-win/)
 
 ## Tools I reach for
 
