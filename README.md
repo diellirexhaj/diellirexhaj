@@ -10,7 +10,14 @@ Rust and AI developer from Prizren, Kosovo. Founder of [Heliodor](https://heliod
 
 **[ClaudeDive](https://github.com/diellirexhaj/claudedive)** is an open-source desktop agent for Windows, driven by Claude Code. You talk or type, and it works in your real apps while you watch and can stop it at any moment.
 
-**Rust tools.** Apps and command-line tools for developers and game developers. They appear here as they are ready.
+**Rust tools.** Command-line tools, each one a single binary for Windows, macOS and Linux:
+
+- [hookproof](https://github.com/diellirexhaj/hookproof) tests Claude Code hooks without starting Claude, and finds guards that fail open
+- [sfxlint](https://github.com/diellirexhaj/sfxlint) checks game audio in CI for clipping, loudness, silence and loop clicks
+- [guidhound](https://github.com/diellirexhaj/guidhound) finds broken references and unused assets in Unity projects, without opening the editor
+- [glbudget](https://github.com/diellirexhaj/glbudget) keeps 3D models (glTF, GLB) within a budget of triangles, draw calls and texture memory
+- [mapweigh](https://github.com/diellirexhaj/mapweigh) shows which packages and files make a JavaScript bundle big, from its source map
+- [bytegate](https://github.com/diellirexhaj/bytegate) fails CI when bundles, CSS, fonts or WebAssembly get too large
 
 **[ClaimParrot](https://claimparrot.com)** is software for US behavioral-health practices. It turns one de-identified insurance denial into an appeal packet: AI drafts it, a person checks it, and the clinic's own clinician reviews and signs.
 
