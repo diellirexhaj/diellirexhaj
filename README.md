@@ -10,6 +10,10 @@ Rust and AI developer from Prizren, Kosovo. Founder of [Heliodor](https://heliod
 
 **[ClaudeDive](https://github.com/diellirexhaj/claudedive)** is an open-source desktop agent for Windows, driven by Claude Code. You talk or type, and it works in your real apps while you watch and can stop it at any moment.
 
+**[Ampwright](https://github.com/diellirexhaj/ampwright)** is a free guitar amp for the computer, with a separate tone for every guitar part of 169 rock songs. It runs as an app and as a VST3 or CLAP plugin. The sound engine, tuner and window are written in Rust, and the amps and pedals are 3D models made with code.
+
+[![Ampwright showing Bohemian Rhapsody: a wooden amp with a blue cabinet, pedals on white plinths](https://raw.githubusercontent.com/diellirexhaj/ampwright/main/docs/pictures/bohemian-rhapsody.png)](https://github.com/diellirexhaj/ampwright)
+
 **Rust tools.** Command-line tools, each one a single binary for Windows, macOS and Linux:
 
 - [hookproof](https://github.com/diellirexhaj/hookproof) tests Claude Code hooks without starting Claude, and finds guards that fail open
