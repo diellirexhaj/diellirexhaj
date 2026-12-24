@@ -16,6 +16,8 @@ Rust and AI developer from Prizren, Kosovo. Founder of [Heliodor](https://heliod
 
 [![Ampwright showing Bohemian Rhapsody: a wooden amp with a blue cabinet, pedals on white plinths](https://raw.githubusercontent.com/diellirexhaj/ampwright/main/docs/pictures/bohemian-rhapsody.png)](https://github.com/diellirexhaj/ampwright)
 
+**[Wright Instruments](https://github.com/diellirexhaj/wright-instruments)** is a pack of 51 free instruments and effects for making music: pianos, organs, synths, guitars, strings, winds, drums, and tools for mixing and vocals. They run as VST3 and CLAP plugins and in an app of their own. Every sound is calculated in Rust while you play, without recordings. [Every plugin has its own page](https://diellirexhaj.github.io/wright-instruments/).
+
 **Rust tools.** Command-line tools, each one a single binary for Windows, macOS and Linux:
 
 - [hookproof](https://github.com/diellirexhaj/hookproof) tests Claude Code hooks without starting Claude, and finds guards that fail open
