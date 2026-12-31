@@ -4,7 +4,7 @@ Dielli Rexhaj is a Rust and AI developer and designer from Prizren, Kosovo. Foun
 
 I ship AI tools, apps and music software. I'm for the open source movement and love making things open source. When I'm not coding I play solo guitar.
 
-[Website](https://diellirexhaj.pages.dev) · [Writing](https://diellirexhaj.pages.dev/writing/) · [LinkedIn](https://www.linkedin.com/in/dielli-rexhaj-3352b7411)
+[diellirexhaj.com](https://diellirexhaj.com) · [About](https://diellirexhaj.com/about/) · [Writing](https://diellirexhaj.com/writing/) · [LinkedIn](https://www.linkedin.com/in/dielli-rexhaj-3352b7411)
 
 ## What I'm building
 
@@ -41,12 +41,12 @@ I ship AI tools, apps and music software. I'm for the open source movement and l
 
 ## What I write about
 
-Running AI models locally, AI agents and evals, the future and the risks of AI, business and markets, design, and engineering. [All articles](https://diellirexhaj.pages.dev/writing/), or a few starting points:
+Running AI models locally, AI agents and evals, the future and the risks of AI, business and markets, design, and engineering. [All articles](https://diellirexhaj.com/writing/), or a few starting points:
 
-- [Why run an AI model on your own hardware](https://diellirexhaj.pages.dev/writing/why-run-ai-models-locally/)
-- [What hardware you need to run a local model](https://diellirexhaj.pages.dev/writing/hardware-for-local-models/)
-- [An AI agent without evals is a demo](https://diellirexhaj.pages.dev/writing/agent-without-evals-is-a-demo/)
-- [Building AI products from a small country](https://diellirexhaj.pages.dev/writing/building-ai-products-from-a-small-country/)
+- [Why run an AI model on your own hardware](https://diellirexhaj.com/writing/why-run-ai-models-locally/)
+- [What hardware you need to run a local model](https://diellirexhaj.com/writing/hardware-for-local-models/)
+- [An AI agent without evals is a demo](https://diellirexhaj.com/writing/agent-without-evals-is-a-demo/)
+- [Building AI products from a small country](https://diellirexhaj.com/writing/building-ai-products-from-a-small-country/)
 
 ## Tools I reach for
 
